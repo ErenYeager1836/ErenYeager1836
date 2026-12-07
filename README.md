@@ -1,9 +1,8 @@
 # Nithishvelan M
 
-**Application Security & Runtime Security Engineer** · Chennai, India
+**Application Security & Runtime Security Engineer** building low-level **C++ systems & game-engine architecture** on the side · Chennai, India
 
-Building SAST/secret-scanning tooling in Python and Linux/eBPF runtime isolation systems in Rust and C++.  
-Open to **Application Security (AppSec)**, **Product Security**, and **DevSecOps / Cloud Security** roles.
+Two tracks: Linux/eBPF runtime security and SAST/secret-scanning tooling in Python/Rust/C++ — and real-time C++ systems programming (networking engines, ECS game architecture, KV stores). Open to **Application Security**, **Product Security**, **DevSecOps/Cloud Security**, and **C++ Systems / Game Engine Programming** roles.
 
 Contact: [mnithishvelan@gmail.com](mailto:mnithishvelan@gmail.com) · [LinkedIn](https://www.linkedin.com/in/nithishvelan-m-096847263/)
 
@@ -12,14 +11,23 @@ Contact: [mnithishvelan@gmail.com](mailto:mnithishvelan@gmail.com) · [LinkedIn]
 ## Featured Security Projects
 
 - **[minirun](https://github.com/ErenYeager1836/minirun)** *(Rust, eBPF/C)* — From-scratch rootless Linux container runtime and eBPF active-defense sandbox.
-  Implements 6 Linux namespaces, Cgroups v2 resource quotas (`memory.max`, `cpu.max`, `pids.max`), pure-Rust Seccomp-BPF syscall filtering (`clone3` fallback), and ring-buffered eBPF tracepoints (`execve`, `connect`, `open*`, `dup2/3`) that correlate reverse-shell stdio redirection and terminate offending containers via `cgroup.kill`, with measured syscall overhead benchmarks.
+  Implements 6 Linux namespaces, Cgroups v2 resource quotas (`memory.max`, `cpu.max`, `pids.max`), pure-Rust Seccomp-BPF syscall filtering (`clone3` fallback), and ring-buffered eBPF tracepoints (`execve`, `connect`, `open*`, `dup2/3`) that correlate reverse-shell stdio redirection and terminate offending containers via `cgroup.kill`, with measured syscall overhead benchmarks. Correctly dual-licensed (MIT userspace / MIT+GPL-2.0 eBPF) to satisfy kernel verifier requirements for GPL-restricted helpers.
 - **[ast-guard](https://github.com/ErenYeager1836/ast-guard)** *(Python)* — AST-based Static Application Security Testing (SAST) scanner and reusable GitHub Action (`ErenYeager1836/ast-guard@v1`).
   Uses `ast.NodeVisitor` traversal to avoid regex comment/docstring false positives and emits OASIS **SARIF 2.1.0** output for GitHub Code Scanning PR gates.
-- **[secret-scanner](https://github.com/ErenYeager1836/secret-scanner)** *(Python)* — Filesystem and Git commit-history secret scanner combining regex signatures with Shannon entropy heuristics (`H >= 3.2`) and mandatory output masking.
-  Verified with 48 automated tests across a Python 3.10–3.13 GitHub Actions CI matrix.
-- **[reconflow](https://github.com/ErenYeager1836/reconflow)** *(Python, PyPI)* — Attack-surface reconnaissance CLI (`pip install reconflow`) combining subdomain discovery, wildcard DNS filtering, and live HTTP probing with structured JSON/Markdown reporting.
 - **[secure-api](https://github.com/ErenYeager1836/secure-api)** *(Python, FastAPI)* — Hardened REST API demonstrating defensive engineering: Argon2id password hashing, JWT authentication, anti-IDOR ownership checks, rate limiting, `THREAT_MODEL.md`, Bandit/flake8 CI gates, and a 28-test pytest suite.
+- **[secret-scanner](https://github.com/ErenYeager1836/secret-scanner)** *(Python)* — Filesystem and Git commit-history secret scanner combining regex signatures with Shannon entropy heuristics (`H >= 3.2`) and mandatory output masking. Verified with 48 automated tests across a Python 3.10–3.13 CI matrix.
 - **[solidity-security-labs](https://github.com/ErenYeager1836/solidity-security-labs)** *(Solidity, Foundry)* — Runnable labs on smart contract bugs (reentrancy, access control, share-inflation rounding). Each has a vulnerable contract, an exploit, a fix and tests, with CI running `forge test`. Learning project, not audit findings.
+- **[reconflow](https://github.com/ErenYeager1836/reconflow)** *(Python, PyPI)* — Attack-surface reconnaissance CLI (`pip install reconflow`) combining subdomain discovery, wildcard DNS filtering, and live HTTP probing with structured JSON/Markdown reporting.
+
+---
+
+## Featured Systems & Game-Engine Projects
+
+- **[game-dev-labs](https://github.com/ErenYeager1836/game-dev-labs)** *(C++17)* — Core game engine architecture portfolio: sparse-set ECS with entity recycling, 2D physics (SAT collision, impulse + friction solver), A*/procedural generation (BSP + cellular automata), fixed-timestep loop with interpolation, and a hierarchical FSM. Full suite verified clean under ASan/UBSan; CI runs a dedicated sanitizer job on every push.
+- **[subtick](https://github.com/ErenYeager1836/subtick)** *(C++20)* — Zero-dependency reliable UDP game networking engine with sub-tick input precision and delta compression, built for low-latency multiplayer.
+- **[tinykv](https://github.com/ErenYeager1836/tinykv)** *(C++20)* — Minimal Redis-compatible key-value server: single-threaded epoll event loop, custom open-addressing hash table, and a slab allocator, built from scratch for Linux.
+- **[asciiforge](https://github.com/ErenYeager1836/asciiforge)** *(C++17)* — ASCII terminal game engine with a double-buffered diff renderer, fixed-timestep loop, tile-map loader, and grid collision. Builds warning-clean under `-Wall -Wextra -Wpedantic -Werror` with full ASan/UBSan coverage.
+- **[build-your-own-kafka](https://github.com/ErenYeager1836/build-your-own-kafka)** *(Java)* — Kafka-like distributed message broker: custom binary TCP protocol, commit-log indexing, and ZooKeeper-based consensus.
 
 ---
 
@@ -36,6 +44,6 @@ Contact: [mnithishvelan@gmail.com](mailto:mnithishvelan@gmail.com) · [LinkedIn]
 ## Core Skills
 
 - **Application & Runtime Security:** SAST (AST traversal), OASIS SARIF 2.1.0, Secret Scanning (Shannon entropy), Threat Modeling (STRIDE), OWASP API Top 10, eBPF Tracepoints, Seccomp-BPF, Linux Namespaces & Cgroups v2
-- **Languages:** Python, Rust, C++17/20, C, Bash
-- **Smart Contract Security (learning):** Solidity, Foundry, reentrancy, access control, ERC-4626 share inflation
+- **Systems & Game Engine Programming:** ECS architecture, 2D physics (SAT, impulse resolution), A*/procedural generation, real-time UDP networking (delta compression, reliability), epoll event loops, custom hash tables & slab allocators, distributed systems (commit logs, consensus)
+- **Languages:** C++17/20, Python, Rust, C, Java, Bash, Solidity
 - **DevSecOps & Quality:** GitHub Actions, Docker, Pytest, Bandit, Valgrind, ASan/UBSan, Linux
