@@ -8,6 +8,12 @@ Contact: [mnithishvelan@gmail.com](mailto:mnithishvelan@gmail.com) · [LinkedIn]
 
 ---
 
+## Flagship Project
+
+- **[culprit](https://github.com/ErenYeager1836/culprit)** *(Rust)* — Cross-platform resource-monitoring and host-security CLI/GUI: ranks processes by CPU/disk-IO/memory with plain-English explanations, detects suspicious/masquerading/miner-pattern processes, correlates "hides when a monitor opens" evasion via a continuous daemon, cross-checks for kernel-level process hiding, audits persistence mechanisms (systemd/cron/autostart), and exports Prometheus metrics — plus a native `egui` desktop GUI with system tray, and a Windows port of the core ranking engine verified on real Windows CI. Every detection layer documents what it honestly cannot prove, rather than overclaiming. Prebuilt binaries via GitHub Releases.
+
+---
+
 ## Featured Security Projects
 
 - **[minirun](https://github.com/ErenYeager1836/minirun)** *(Rust, eBPF/C)* — From-scratch rootless Linux container runtime and eBPF active-defense sandbox.
@@ -28,6 +34,8 @@ Contact: [mnithishvelan@gmail.com](mailto:mnithishvelan@gmail.com) · [LinkedIn]
 - **[tinykv](https://github.com/ErenYeager1836/tinykv)** *(C++20)* — Minimal Redis-compatible key-value server: single-threaded epoll event loop, custom open-addressing hash table, and a slab allocator, built from scratch for Linux.
 - **[asciiforge](https://github.com/ErenYeager1836/asciiforge)** *(C++17)* — ASCII terminal game engine with a double-buffered diff renderer, fixed-timestep loop, tile-map loader, and grid collision. Builds warning-clean under `-Wall -Wextra -Wpedantic -Werror` with full ASan/UBSan coverage.
 - **[build-your-own-kafka](https://github.com/ErenYeager1836/build-your-own-kafka)** *(Java)* — Kafka-like distributed message broker: custom binary TCP protocol, commit-log indexing, and ZooKeeper-based consensus.
+- **[miniraft](https://github.com/ErenYeager1836/miniraft)** *(Go)* — Raft consensus from the original paper: leader election, log replication with conflict-based fast backtracking, the Figure-8 commit-index safety rule, and persistence across simulated restarts, tested over a simulated unreliable network (delay/drop/partition) rather than direct in-process calls. `go test -race` clean, including a 5-node partition/split-brain test.
+- **[minilsm](https://github.com/ErenYeager1836/minilsm)** *(Rust)* — LSM-tree storage engine: WAL-backed memtable, block-based SSTables with sparse indexing and bloom filters, newest-wins reads with tombstone handling, and compaction — a different storage-engine design from `tinykv`'s hash table. Fuzz-tested against a `HashMap` reference model; Criterion benchmarks show compaction's real read-amplification win (29µs → 8µs point lookups). `#![forbid(unsafe_code)]`.
 
 ---
 
