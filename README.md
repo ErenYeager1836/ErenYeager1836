@@ -4,7 +4,7 @@
 
 Two tracks: Linux/eBPF runtime security and SAST/secret-scanning tooling in Python/Rust/C++ — and real-time C++ systems programming (networking engines, ECS game architecture, KV stores). Open to **Application Security**, **Product Security**, **DevSecOps/Cloud Security**, and **C++ Systems / Game Engine Programming** roles.
 
-Contact: [mnithishvelan@gmail.com](mailto:mnithishvelan@gmail.com) · [LinkedIn](https://www.linkedin.com/in/nithishvelan-m-096847263/)
+Contact: [mnithishvelan@gmail.com](mailto:mnithishvelan@gmail.com) · [LinkedIn](https://www.linkedin.com/in/nithishvelan-m-096847263/) · [HackerOne](https://hackerone.com/erenyeager94) · [Bugcrowd](https://bugcrowd.com/erenyeager94) · [Intigriti](https://app.intigriti.com/researcher/profile/erenyeager94)
 
 ---
 
